@@ -16,7 +16,7 @@ function DetailCard() {
   return (
     <WrapperAll>
       <div>
-        <img alt={find_db?.title} src={find_db?.imageUrl} />
+        <img alt={find_db?.title} src={find_db?.images?.[0].imageUrl} />
       </div>
       <div className="second_block">
         <WrapperTitle>
@@ -49,8 +49,14 @@ const WrapperAll = styled("div")`
   flex-direction: column;
   gap: 25px;
   padding: 10px 20px; 
+  & > div {
+  display: flex;
+   align-items: center;   
+  justify-content: center;
+  }
   & > div > img {
-    width: 100%;
+    width: 300px;
+    heith: 300px;
     object-fit: cover;
   }
   .second_block {

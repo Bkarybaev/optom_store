@@ -2,7 +2,7 @@ import { createAsyncThunk, createSlice } from "@reduxjs/toolkit";
 
 export const getAll = createAsyncThunk("data/getAll", async () => {
   try {
-    return await fetch("http://10.10.10.24:9091/product/getAll", {
+    return await fetch("http://localhost:9091/product/getAll", {
       method: "GET",
       headers: {
         "Content-Type": "application/json",
@@ -17,7 +17,7 @@ export const getAll = createAsyncThunk("data/getAll", async () => {
 });
 export const findById = createAsyncThunk("data/findById", async (id) => {
   try {
-    return await fetch("http://10.10.10.24:9091/product/findById/" + id, {
+    return await fetch("http://localhost:9091/product/findById/" + id, {
       method: "GET",
       headers: {
         "Content-Type": "application/json",

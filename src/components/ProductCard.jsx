@@ -7,7 +7,7 @@ function ProductCard({ i }) {
   return (
     <WrapperAll onClick={() => navigate("/" + i?.id)}>
       <div>
-        <img src={i?.imageUrl} alt={i?.name} />
+        <img src={i.images?.[0]?.imageUrl} alt={i?.name} />
       </div>
       <div>
         <p>{i?.title}</p>
